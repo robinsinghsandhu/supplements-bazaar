@@ -1,5 +1,7 @@
 # Project status
 ## Gate 1 foundation in progress - 2026-12-25 UTC
+Follow-up smoke: one synthetic published verified row appeared in GET /api/products and one pending draft did not. Both were deleted; the product count returned zero. Failure and authorization tests remain.
+
 Update: Preview environment DB binding now points to the separate empty test database. Retry 186eea24 built successfully; authenticated GET /api/products returned {"products":[]}, while an InPrivate request reached Cloudflare Access login. This supersedes the earlier unbound statement.
 
 Important: The preview binding is shared by all non-production branches on future builds, not isolated to Gate 1. Treat this database as synthetic test-only; do not add customer or sensitive data. Draft exclusion, positive records, failure paths and authorization beyond Access still require tests.
