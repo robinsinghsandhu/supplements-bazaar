@@ -1,5 +1,9 @@
 # Project status
 
+## Authenticated restore preview smoke test - 2026-12-25 UTC
+
+Owner signed in to Access for e0776ff8.supplements-bazaar.pages.dev. The homepage rendered; the catalogue showed 11 products; searching Multivitamin returned one result and its 60-tablet product modal opened. This supersedes the login-pending note below. This was a limited same-host preview smoke test, not a full restore: independent ZIP deployment, Git history and service settings remain untested. Do not merge restore-test-gate0. This test does not validate product claims.
+
 ## Isolated backup preview test - 2026-12-25 UTC
 
 Branch restore-test-gate0 was created from backup-main-2026-12-25-gate0 at 2c05c5c, then a documentation-only marker was committed at 0991214. Cloudflare reported successful preview builds. Opening the marker preview reached Access login; authenticated runtime and content remain untested. Owner login is needed to continue. Do not merge the test branch. This is a same-host branch-based build test, not a full restore from the independent ZIP or recovery of Git history and service settings.
