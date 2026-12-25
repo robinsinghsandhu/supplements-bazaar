@@ -1,4 +1,17 @@
 # Project status
+## Gate 1 foundation in progress - 2026-12-25 UTC
+Founder approved Gate 1 on a secure preview. Branch gate1-foundation is based on main 40df945. No production merge or payment enablement is authorized.
+
+Separate D1 supplements-bazaar-gate1-preview was created in the owner account. migrations/0001_products.sql defines pending-by-default products with nullable price, servings and protein. Publishing requires verified status and a source note; this is not proof of authenticity. No real products imported.
+
+Console smoke: publishing a pending synthetic row failed its CHECK. A draft was inserted, updated, read as pending and unpublished, deleted, and count returned zero. This is not a security or restore test.
+
+functions/api/products.js is a read-only foundation for published verified records with bounded results and no-store responses. It is not yet bound or runtime-tested. No editable application admin, refreshed catalogue UI, enquiries, labels, batch verification or AI is complete.
+
+AI candidate only: server-side Gemini gateway with consent, no sensitive customer data, structured output validation, catalogue grounding, rate and quota cutoff and kill switch. Label X-Ray must limit untrusted uploads, minimize retention, show uncertainty and never certify authenticity. Search should use verified catalogue text; semantic retrieval and automation need least privilege, idempotency and founder approval for external actions. Nothing is enabled.
+
+Next: isolate the preview binding, verify anonymous denial and authenticated API behavior, draft exclusion and failure handling. Build founder-only admin with server-side authorization, CSRF protection, validation, audit and export. Recheck free quotas and terms; test desktop, mobile and rollback before Gate 2. Gate 0 blockers: sitemap fetch cause unresolved; independent deployment, Git history and service settings restore untested. Product facts, image rights, contacts and compliance need verification. PRs #7 and #8 remain unmerged.
+
 
 ## Authenticated restore preview smoke test - 2026-12-25 UTC
 
