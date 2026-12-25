@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://supplements-bazaar.pages.dev/sitemap.xml
