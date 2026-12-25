@@ -36,3 +36,5 @@ Zero-budget guardrail: verify current free-tier limits before adding services; d
 
 
 Analytics recheck (25 Dec 2026, 18:04 UTC): Cloudflare Web Analytics showed 16 visits and 18 page views over the last 24 hours with bot exclusion. Counts may include our tests and do not establish organic traffic.
+
+Update, 25 December: The live site now includes a bilingual two-product reference comparison of category, pack sizes and flavours from the existing catalogue. It labels these facts unverified and does not compare ingredients, nutrition, prices or availability. Desktop selector and Hindi toggle, stacked mobile layout, and existing search/modal interactions passed limited preview smoke tests; a live selector also updated after deployment. This is not a full QA or verification of the catalogue.
