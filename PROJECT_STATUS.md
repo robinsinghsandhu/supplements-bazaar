@@ -1,5 +1,9 @@
 # Project status
 ## Gate 1 foundation in progress - 2026-12-25 UTC
+Update: Preview environment DB binding now points to the separate empty test database. Retry 186eea24 built successfully; authenticated GET /api/products returned {"products":[]}, while an InPrivate request reached Cloudflare Access login. This supersedes the earlier unbound statement.
+
+Important: The preview binding is shared by all non-production branches on future builds, not isolated to Gate 1. Treat this database as synthetic test-only; do not add customer or sensitive data. Draft exclusion, positive records, failure paths and authorization beyond Access still require tests.
+
 Founder approved Gate 1 on a secure preview. Branch gate1-foundation is based on main 40df945. No production merge or payment enablement is authorized.
 
 Separate D1 supplements-bazaar-gate1-preview was created in the owner account. migrations/0001_products.sql defines pending-by-default products with nullable price, servings and protein. Publishing requires verified status and a source note; this is not proof of authenticity. No real products imported.
