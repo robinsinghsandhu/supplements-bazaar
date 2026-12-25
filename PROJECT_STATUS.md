@@ -1,4 +1,22 @@
 # Project status
+
+## Gate 0 follow-up - 2026-12-25 UTC
+This follow-up supersedes the earlier exposure and backup observations below. Stop before Gate 1; PRs #7 and #8 remain unmerged. No storefront replacement, orders, payments, AI, admin or database was enabled.
+Preview security: Cloudflare Pages Restrict previews was enabled. InPrivate requests to 30dd4901 and 3c8409c9 reached Access login after propagation; the production pages.dev storefront still rendered publicly. This is a limited unauthenticated test, not a full policy audit or a successful owner login test. Live claims and image rights still need verification.
+
+Sitemap: the public XML returned HTTP 200 and application/xml in a fresh browser network test. Earlier Search Console live inspection fetched it, but the sitemap report still showed Couldn't fetch, unknown type and zero pages. Resubmission was accepted on Dec 26 in the console; that does not prove processing or indexing. Recheck after Google retries.
+
+Recovery: the Gate 0 ZIP was extracted separately and public/index.html opened locally; catalogue navigation, creatine search and a product modal worked in a limited smoke test. This was not a full deployment restore. A later main ZIP containing the directive and status was downloaded to Downloads. ZIPs omit Git history, other branches, Cloudflare configuration and external services. Retain independent copies and test a reviewed branch and preview restore before production rollback.
+
+Free-tier candidate, not deployed: static Pages from the private repository; future server-side Pages Functions or Workers for validated, rate-limited enquiries; D1 only if needed for structured data, with restricted access, exports, quota monitoring and tested recovery. Cloudflare documents 100,000 Workers Free requests/day shared with Pages Functions, and D1 Free 5 million rows read/day, 100,000 rows written/day, 5 GB total and 10 databases. D1 returns errors at daily limits and rejects writes at storage limits. Revalidate account plan and current terms before implementation; do not upgrade or enable billing.
+
+Sources: https://developers.cloudflare.com/workers/platform/pricing/ ; https://developers.cloudflare.com/d1/platform/pricing/ ; https://developers.cloudflare.com/pages/configuration/preview-deployments/ ; https://ai.google.dev/gemini-api/terms
+
+Gemini unpaid terms allow submitted content and responses to improve products and human review; do not submit confidential, sensitive or personal information. Privacy, consent, age eligibility, retention, quota and a genuinely free compliant AI path remain unresolved before Gate 2. Instagram, WhatsApp, product facts and image rights remain pending verification. Compliance for orders and payments remains unresolved.
+
+## Earlier audit snapshot (superseded where noted above)
+
+
 Updated 2026-12-25 UTC. Gate 0 only; stop for founder approval before Gate 1. This is a limited audit, not a full security or accessibility review.
 
 Architecture: private GitHub robinsinghsandhu/supplements-bazaar; static HTML, JS, CSS and assets in public/. Cloudflare Pages uses build command exit 0, output public, main with automatic deployment. Production 2c05c5c was green and https://supplements-bazaar.pages.dev/ rendered. The original failure was not reproduced.
