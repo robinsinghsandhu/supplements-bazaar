@@ -1,5 +1,9 @@
 # Project status
 
+## Isolated backup preview test - 2026-12-25 UTC
+
+Branch restore-test-gate0 was created from backup-main-2026-12-25-gate0 at 2c05c5c, then a documentation-only marker was committed at 0991214. Cloudflare reported successful preview builds. Opening the marker preview reached Access login; authenticated runtime and content remain untested. Owner login is needed to continue. Do not merge the test branch. This is a same-host branch-based build test, not a full restore from the independent ZIP or recovery of Git history and service settings.
+
 ## Gate 0 follow-up - 2026-12-25 UTC
 This follow-up supersedes the earlier exposure and backup observations below. Stop before Gate 1; PRs #7 and #8 remain unmerged. No storefront replacement, orders, payments, AI, admin or database was enabled.
 Preview security: Cloudflare Pages Restrict previews was enabled. InPrivate requests to 30dd4901 and 3c8409c9 reached Access login after propagation; the production pages.dev storefront still rendered publicly. This is a limited unauthenticated test, not a full policy audit or a successful owner login test. Live claims and image rights still need verification.
