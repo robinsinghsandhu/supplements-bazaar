@@ -33,3 +33,6 @@ Before selecting tools, compare licences, hosting and inference costs, isolation
 Organic Instagram: after confirming account and rights, use original English/Hindi educational posts about label reading, pack comparisons and authenticity, plus owner-reviewed product updates. Avoid unsupported health claims, maintain a sustainable cadence and measure profile visits and enquiries. No posts or messages were sent.
 
 Zero-budget guardrail: verify current free-tier limits before adding services; do not activate billing or purchase infrastructure. Revisit international expansion after catalogue, operations, localization and each market's regulatory requirements are verified.
+
+
+Analytics recheck (25 Dec 2026, 18:04 UTC): Cloudflare Web Analytics showed 16 visits and 18 page views over the last 24 hours with bot exclusion. Counts may include our tests and do not establish organic traffic.
